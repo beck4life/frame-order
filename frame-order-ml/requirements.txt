@@ -1,0 +1,5 @@
+numpy==2.2.4
+scipy==1.15.2
+Pillow==11.1.0
+opencv-python-headless==4.11.0.86
+onnxruntime==1.21.0

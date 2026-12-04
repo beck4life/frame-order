@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0+cpu
+torchvision==0.21.0+cpu
+transformers==4.49.0
+onnx==1.17.0
+onnxruntime==1.21.0

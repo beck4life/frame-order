@@ -1,0 +1,13 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+models
+tests
+local-samples
+NOTES.md
+README.md
+examples
+.git
+.gitignore
+*.log
