@@ -1,9 +1,0 @@
-node_modules
-tests
-local-samples
-.git
-.gitignore
-NOTES.md
-README.md
-examples
-*.log
